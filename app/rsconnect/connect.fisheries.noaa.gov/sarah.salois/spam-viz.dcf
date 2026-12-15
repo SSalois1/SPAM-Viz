@@ -5,7 +5,7 @@ account: sarah.salois
 server: connect.fisheries.noaa.gov
 hostUrl: https://connect.fisheries.noaa.gov/__api__
 appId: 762
-bundleId: 7596
+bundleId: 8533
 url: https://connect.fisheries.noaa.gov/content/9b9f52c7-1de6-4efe-ac29-3eb29cb23aef/
 version: 1
 asMultiple: FALSE
